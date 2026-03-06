@@ -1,0 +1,31 @@
+# OS / junk
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Build output (adjust to your tech)
+dist/
+build/
+out/
+
+# Node (if applicable)
+node_modules/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+.venv/
+
+# Output
+downloads/
+output/
+
